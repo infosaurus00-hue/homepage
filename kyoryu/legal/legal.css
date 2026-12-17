@@ -1,0 +1,43 @@
+/* 恐竜コロシアム 規約などのページ（2026-12-17）。読みやすさ優先：16px 以上・行間 1.8・コントラスト AA 以上・横幅 46em まで */
+:root { --ink: #2b2118; --sub: #5d4f40; --paper: #fbf6ec; --line: #d9ccb4; --gold: #8a5a12; --mark: #fff1a8; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.8 "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+a { color: var(--gold); text-underline-offset: 2px; word-break: break-all; }
+a:focus-visible, [tabindex]:focus-visible { outline: 3px solid #1a5fb4; outline-offset: 2px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 8px; top: 8px; background: #fff; padding: 6px 10px; z-index: 10; }
+.top { background: #2b2118; padding: 12px 20px; }
+.top a { color: #f3dfb4; font-weight: 700; text-decoration: none; letter-spacing: .05em; }
+main { max-width: 46em; margin: 0 auto; padding: 24px 20px 48px; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: .6em 0 .8em; border-bottom: 3px solid var(--gold); padding-bottom: .3em; }
+h2 { font-size: 1.25rem; margin: 2em 0 .6em; padding-left: .6em; border-left: 5px solid var(--gold); }
+h3 { font-size: 1.08rem; margin: 1.6em 0 .4em; }
+h4 { font-size: 1rem; margin: 1.2em 0 .3em; }
+p, li { margin: .4em 0; }
+ol, ul { padding-left: 1.6em; }
+mark { background: var(--mark); color: var(--ink); padding: 0 .15em; }
+.draft { background: var(--mark); border: 1px solid #c9a800; padding: 10px 14px; border-radius: 6px; font-weight: 700; }
+.tbl { overflow-x: auto; margin: 1em 0; }
+table { border-collapse: collapse; width: 100%; min-width: 32em; background: #fff; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; vertical-align: top; text-align: left; }
+thead th, tbody th { background: #f1e6cf; font-weight: 700; }
+tbody th { width: 11em; }
+table.kv { min-width: 0; }
+.list li { margin: .6em 0; font-size: 1.05rem; }
+.foot { border-top: 1px solid var(--line); padding: 20px; text-align: center; color: var(--sub); font-size: .9rem; }
+.foot nav a { margin: 0 .5em; display: inline-block; }
+.foot a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 700; }
+@media (max-width: 600px) {
+  h1 { font-size: 1.35rem; } main { padding: 16px 14px 40px; }
+  table.kv, table.kv tbody, table.kv tr, table.kv th, table.kv td { display: block; width: auto; }
+  table.kv tr { border-bottom: 1px solid var(--line); }
+  table.kv th { border-bottom: 0; }
+  table.grid { min-width: 0; }
+  table.grid thead { position: absolute; left: -9999px; }
+  table.grid, table.grid tbody, table.grid tr, table.grid td { display: block; width: auto; }
+  table.grid tr { border: 1px solid var(--line); margin-bottom: 10px; }
+  table.grid td { border: 0; border-top: 1px solid var(--line); }
+  table.grid td:first-child { border-top: 0; background: #f1e6cf; font-weight: 700; }
+  table.grid td:not(:first-child)::before { content: attr(data-label); display: block; font-size: .85rem; color: var(--sub); font-weight: 700; }
+}
